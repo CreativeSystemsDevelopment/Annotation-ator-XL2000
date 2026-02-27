@@ -1,0 +1,37 @@
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Data migrated to Neon PostgreSQL
+data_archive/
+
+# Annotator artifacts migrated to Neon + Cloudflare R2
+tools/annotator/data/
+tools/annotator/annotations/
+
+# Model weights & training outputs
+*.pt
+colab/colab_runs/
+
+# Dataset artifacts (regenerable from Colab/Roboflow)
+atlas-dataset/
+atlas-components/
+dataset_temp/
+raw_temp/
+20%/
+
+# Backups & temp exports
+_backup/
+_backup2/
+_zip_check/
+02(3)_CABLE LIST*/
+
+# Stray CSVs (should be on Neon)
+mar2022_jun2024_indirect_downtime.csv
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "plugins": {
+    "neon-postgres": {
+      "enabled": true
+    },
+    "cloudflare": {
+      "enabled": true
+    },
+    "create-plugin": {
+      "enabled": true
+    },
+    "compound-engineering": {
+      "enabled": true
+    },
+    "huggingface-skills": {
+      "enabled": true
+    },
+    "continual-learning": {
+      "enabled": true
+    }
+  }
+}
