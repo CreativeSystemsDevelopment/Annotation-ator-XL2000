@@ -1,0 +1,27 @@
+{
+  "page": 18,
+  "masked_pairs": [
+    0,
+    1
+  ],
+  "pair_info": {
+    "0": {
+      "label": "MCB 2 Phase",
+      "component_bbox": [
+        148.28,
+        124.28,
+        166.3,
+        152.32
+      ]
+    },
+    "1": {
+      "label": "T",
+      "component_bbox": [
+        220.34,
+        129.26,
+        234.34,
+        151.3
+      ]
+    }
+  }
+}

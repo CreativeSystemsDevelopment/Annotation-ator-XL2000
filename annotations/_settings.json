@@ -1,0 +1,42 @@
+{
+  "stroke_width": 1,
+  "snap_padding": 1,
+  "roboflow": {
+    "api_key": "kh6oSo1qLCk6tWT8cvY7",
+    "workspace": "Atlas-Platform-API",
+    "project": "atlas-schematics"
+  },
+  "rf_coco_name": "atlas-roboflow",
+  "rf_coco_train_pct": 98,
+  "rf_dataset_name": "atlas-dataset",
+  "rf_train_pct": 100,
+  "comp_dataset_name": "atlas-components-7to40-validated",
+  "comp_train_pct": 80,
+  "comp_upload_drive": true,
+  "checklist_checked": [
+    "AMP",
+    "CNV",
+    "CT",
+    "DBU",
+    "ELB",
+    "ELB 2 Phase",
+    "ELB 3 Phase",
+    "F",
+    "INV",
+    "LNF",
+    "M",
+    "MC 2 Phase",
+    "MC 3 Phase",
+    "MCB 2 Phase",
+    "MCB 3 Phase",
+    "MS 3 Phase",
+    "PL",
+    "R",
+    "RTC",
+    "T",
+    "THR 3 Phase",
+    "WHM",
+    "\uff24\uff22\uff35",
+    "\uff29\uff2e\uff36"
+  ]
+}
